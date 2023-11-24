@@ -1,0 +1,2 @@
+This happens bc your ros env doesnt know the type of the message beeing sent.
+The solution is to compile the project (the code runnin on the rpi and jetson) and then source the two corresponding install/setup.bash files.
