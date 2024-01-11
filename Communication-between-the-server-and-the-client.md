@@ -5,3 +5,5 @@ Step :
     In a third terminal : open a web page with address :http://161.35.86.239:5502/
    
 Now u should see the website !
+
+TO update the website on the server modify the files in: /var/www/autocab.joel.rs/html
