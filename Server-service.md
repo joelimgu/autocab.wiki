@@ -1,7 +1,7 @@
 A systemd service makes the server work in the backgrownd. So launching a service manually wont work if the service is started as it uses the same port.
 
 To see if the service is running:
-```sudo systemctl start autocab.service```
+```sudo systemctl status autocab.service```
 To start the service: 
 ```sudo systemctl start autocab.service```
 To stop the service:
